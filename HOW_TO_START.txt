@@ -1,0 +1,28 @@
+Activate Virtual Environment
+Run this:
+.\venv\Scripts\Activate.ps1
+
+Check Python Version
+Run:
+python --version
+
+It must show:
+Python 3.10.9
+
+
+
+FLOW OF THE  PROJECCT 
+
+STOCK_PREDICTION_CLI/
+│
+├── app.py                  ← Streamlit main file
+│
+├── data_processing.py      ← download + preprocessing
+├── model_building.py       ← model architecture
+├── model_training.py       ← load / train logic
+├── prediction.py           ← testing + future forecast
+│
+├── models/
+│
+└── .streamlit/
+      └── config.toml
