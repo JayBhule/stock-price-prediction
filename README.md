@@ -1,69 +1,123 @@
-# 📈 Stock Price Prediction using LSTM (Streamlit App)
+# 📈 Stock Price Prediction using LSTM
 
-## 📌 Project Overview
-
-This project is a Deep Learning-based Stock Price Prediction Web Application built using:
-
-- Python
-- TensorFlow / Keras (LSTM Model)
-- Streamlit (Web UI)
-- Yahoo Finance API (yfinance)
-
-The application predicts the next 7 days of stock closing prices using historical stock data starting from January 1, 2020.
+An end-to-end Machine Learning project that predicts the next 7 days stock prices using LSTM (Long Short-Term Memory) neural networks and provides a simple interactive UI built with Streamlit.
 
 ---
 
-## ⚠️ Disclaimer
+## 🚀 Project Overview
 
-This project is developed for **educational purposes only**.
+This project demonstrates a complete machine learning pipeline:
 
-- The model is NOT suitable for real-world trading.
-- Stock markets are influenced by many external factors.
-- Predictions may not be accurate.
-- Do NOT use this model for financial decisions.
+- Data collection and preprocessing  
+- Feature scaling  
+- Sequence generation for time-series forecasting  
+- LSTM model building and training  
+- Future 7-day prediction  
+- Interactive web application using Streamlit  
 
----
-
-## 🚀 Features
-
-✔ Predict next 7 days stock prices  
-✔ Multiple stock selection  
-✔ Save & Load trained models  
-✔ Shows model last updated date  
-✔ Displays RMSE & MAE performance metrics  
-✔ Dark theme UI  
-✔ Modular project structure  
-✔ Clean Streamlit interface  
+The goal of this project is to understand real-world time series forecasting and build a deployable ML system.
 
 ---
 
-## 🧠 Machine Learning Model
+## 🧠 Machine Learning Approach
 
-### Model Used:
-LSTM (Long Short-Term Memory) Neural Network
-
-LSTM is a type of Recurrent Neural Network (RNN) designed to work with time-series data.
+- **Model Type:** LSTM (Recurrent Neural Network)  
+- **Problem Type:** Time Series Forecasting  
+- **Input:** Historical stock closing prices  
+- **Output:** Predicted next 7 days prices  
+- **Framework:** TensorFlow / Keras  
 
 ### Why LSTM?
-- Captures long-term dependencies
-- Works well for sequential data
-- Suitable for stock price forecasting
+
+LSTM is specifically designed to handle sequential data and is very effective for time-series prediction because it can remember long-term dependencies.
 
 ---
 
-## 📊 Model Evaluation Metrics
+## 🏗️ Project Structure
 
-The app uses two evaluation metrics:
 
-### 1️⃣ RMSE (Root Mean Squared Error)
-Measures how far predictions are from actual values.
-Lower RMSE = Better accuracy.
+stock_prediction_CLI/
+│
+├── data_processing.py # Data cleaning and sequence generation
+├── model_building.py # LSTM model architecture
+├── model_training.py # Model training and saving
+├── prediction.py # Future 7-day prediction logic
+├── app.py # Streamlit web application
+├── requirements.txt # Required dependencies
+├── README.md
+├── WORKFLOW.md
+└── .gitignore
 
-### 2️⃣ MAE (Mean Absolute Error)
-Measures average absolute difference between predicted and actual prices.
-Lower MAE = Better performance.
 
 ---
 
-## 🏗 Project Structure
+## 🔄 Workflow
 
+1. Load historical stock data  
+2. Normalize data using MinMaxScaler  
+3. Create time-series sequences  
+4. Train LSTM model  
+5. Save trained model  
+6. Predict next 7 days  
+7. Display results in Streamlit UI  
+
+---
+
+## 🖥️ How To Run This Project
+
+### Step 1: Clone Repository
+
+```bash
+git clone https://github.com/JayBhule/stock-price-prediction.git
+cd stock-price-prediction
+Step 2: Create Virtual Environment
+python -m venv venv
+venv\Scripts\activate
+Step 3: Install Requirements
+pip install -r requirements.txt
+Step 4: Run Application
+streamlit run app.py
+📊 Technologies Used
+
+Python
+
+Pandas
+
+NumPy
+
+TensorFlow / Keras
+
+Scikit-learn
+
+Streamlit
+
+Git & GitHub
+
+📌 Key Features
+
+✔ Modular code structure
+✔ Clean separation of concerns
+✔ Reusable model training pipeline
+✔ Interactive UI
+✔ Future prediction support
+✔ Version controlled using Git
+
+📈 Future Improvements
+
+Add multiple stock support
+
+Add model performance metrics (RMSE, MAE)
+
+Deploy using Streamlit Cloud
+
+Add database integration
+
+Add model retraining feature
+
+👨‍💻 Author
+
+Jay Bhule
+Final Year Computer Science Engineering Student
+Passionate about Machine Learning and AI Systems
+
+GitHub: https://github.com/JayBhule
